@@ -26,4 +26,7 @@ Aktsepteerimiskriteerium: infosüsteemi on loodud tellimus, kus on kliendi-, too
 
 ![335063324_217358004185170_7780989006574982290_n](https://user-images.githubusercontent.com/113007407/223661119-c3fd8dde-7492-4242-b6d7-efac6a95d510.jpg)
 
-![lillepood drawio](https://user-images.githubusercontent.com/113007373/223673412-d5571dfb-1d92-4a2c-a919-2b2ee89d4c39.svg)
+
+##  
+
+![lillepood drawio](https://user-images.githubusercontent.com/113007373/223674448-29f6569f-5b63-4bb7-80dd-e39a652aa291.svg)
