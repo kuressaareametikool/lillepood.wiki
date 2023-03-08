@@ -24,4 +24,5 @@ Soovin tellida poest/ veebipoest lilli.
 Tulemus: lilled saabuvad kliendile õigeaegselt.  
 Aktsepteerimiskriteerium: infosüsteemi on loodud tellimus, kus on kliendi-, toote-,  tarne - ja makseinfo.  
 
+![335063324_217358004185170_7780989006574982290_n](https://user-images.githubusercontent.com/113007407/223661119-c3fd8dde-7492-4242-b6d7-efac6a95d510.jpg)
 
