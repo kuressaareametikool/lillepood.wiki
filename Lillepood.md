@@ -18,7 +18,7 @@ Kasutuslood:
 8. ostu tellimus (pood)
 9. üldinfo (poe lahtioleku aeg, jms)
 
-Kasutuslugu nr 2:
+Kasutuslugu nr 2:  
 Tegutsejad: klient, müüja
 Soovin tellida poest/ veebipoest lilli.  
 Tulemus: lilled saabuvad kliendile õigeaegselt. 
