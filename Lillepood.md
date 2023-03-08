@@ -19,9 +19,9 @@ Kasutuslood:
 9. üldinfo (poe lahtioleku aeg, jms)
 
 Kasutuslugu nr 2:  
-Tegutsejad: klient, müüja
-Soovin tellida poest/ veebipoest lilli.  
-Tulemus: lilled saabuvad kliendile õigeaegselt. 
-Aktsepteerimiskriteerium: infosüsteemi on loodud tellimus, kus on kliendi-, toote-,  tarne - ja makseinfo. 
+Tegutsejad: klient, müüja  
+Soovin tellida poest/ veebipoest lilli.   
+Tulemus: lilled saabuvad kliendile õigeaegselt.  
+Aktsepteerimiskriteerium: infosüsteemi on loodud tellimus, kus on kliendi-, toote-,  tarne - ja makseinfo.  
 
 
